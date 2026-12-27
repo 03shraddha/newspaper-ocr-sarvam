@@ -2,6 +2,10 @@
 
 **An AI-powered news intelligence system for India's 22 official languages.**
 
+![A Hindi newspaper PDF is scanned and its headlines are translated into English](docs/demo.gif)
+
+*Slow steps are sped up.*
+
 Upload regional news in any Indian language — as a PDF, image, or audio recording. The app extracts every word, identifies headlines, auto-detects the source language, translates to your chosen language, classifies stories by topic, and lets you have a full conversation with the content — all through Sarvam AI's India-native language stack.
 
 ---
